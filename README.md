@@ -47,7 +47,7 @@ git clone https://github.com/ryanprado2109-alt/Analisador-de-publica-es-e-coment
 **2. Entre na pasta do projeto:**
 
 ```bash
-cd NO
+cd Analisador-de-publica-es-e-coment-rios
 ```
 
 **3. Instale a dependência:**
