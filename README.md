@@ -41,13 +41,13 @@ Durante o desenvolvimento, foram utilizados conceitos importantes de programaç�
 **1. Clone o repositório:**
 
 ```bash
-git clone URL_DO_SEU_REPOSITORIO
+git clone https://github.com/ryanprado2109-alt/Analisador-de-publica-es-e-coment-rios.git
 ```
 
 **2. Entre na pasta do projeto:**
 
 ```bash
-cd NOME_DO_REPOSITORIO
+cd NO
 ```
 
 **3. Instale a dependência:**
