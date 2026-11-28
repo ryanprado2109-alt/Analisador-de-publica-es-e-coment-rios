@@ -1,0 +1,1 @@
+# Analisador-de-publica-es-e-coment-rios
